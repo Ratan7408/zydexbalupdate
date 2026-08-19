@@ -1,0 +1,16 @@
+{
+  "name": "zydextopup-bot",
+  "version": "1.0.0",
+  "description": "Telegram group bot — Magnus billing balance updates (no auto top-up)",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "mysql2": "^3.14.1",
+    "node-cron": "^3.0.3",
+    "telegraf": "^4.16.3"
+  }
+}
